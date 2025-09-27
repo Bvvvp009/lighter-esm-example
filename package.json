@@ -1,7 +1,7 @@
 {
   "name": "test-npm-package",
   "version": "1.0.0",
-  "description": "",
+  "description": "Lighter SDK Test Package with ES Module Support",
   "license": "ISC",
   "author": "",
   "type": "commonjs",
@@ -13,8 +13,8 @@
     "test": "ts-node index.ts",
     "lighter:es": "node --experimental-wasm-modules lighter-es-module.mjs",
     "lighter:simple": "node --experimental-wasm-modules lighter-simple-es.mjs",
-    "lighter:fixed": "node --experimental-wasm-modules test_lighter_fixed.mjs"
-    
+    "lighter:fixed": "node --experimental-wasm-modules test_lighter_fixed.mjs",
+    "docs:examples": "echo 'Lighter SDK ES Module Examples:' && echo '1. npm run lighter:simple  - Simple ES module version' && echo '2. npm run lighter:es      - Advanced ES module with fallbacks' && echo '3. npm run lighter:fixed   - Trading bot compatible version' && echo '4. npm run dev            - TypeScript CommonJS version'"
   },
   "dependencies": {
     "dotenv": "^17.2.2",
